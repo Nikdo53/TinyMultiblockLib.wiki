@@ -10,7 +10,7 @@ The main distinction is that the MB structure has other, different blocks under 
 While this lib does have support for MB structures, modders are expected to handle the placement logic themselves. Some people might want the MB to be placed instantly, while others could have a hammer that constructs it, there's no fit all solution. Though check the BlockPatternUtils for some helpers and the example DiamondStructureBlock for a minimal implementation.
 
 ##  Center Blocks
-All blocks have a blockstate property for based on if they're a center block or not. Despite it being called center, it doesn't necessarily have to be the actual center, just the place where the block would be placed, were it just a regular block. For example, any doors center would be the lower block.
+All blocks in an MB have a blockstate property based on if they're a center block or not. Despite it being called center, it doesn't necessarily have to be the actual center, just the place where the block would be placed, were it just a regular block. For example, a doors center would be the lower block, and the beds the feet.
 
 Any block in a multiblock can get the blockpos of it's center either with IMultiBlock.getCenter(level, pos) or directly from the blockentity.
 
